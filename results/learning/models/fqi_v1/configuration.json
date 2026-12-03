@@ -1,0 +1,46 @@
+{
+    "dataset": "results\\learning\\datasets\\S10000_start100000_MC512\\transitions.csv",
+    "campaigns": 10000,
+    "cost_expanded_samples": 210000,
+    "cross_fitting_folds": 5,
+    "costs": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        30,
+        50
+    ],
+    "feature_columns": [
+        "posterior_mean",
+        "posterior_mean_std",
+        "posterior_mean_range",
+        "best_mean",
+        "best_std",
+        "top_two_gap",
+        "top_ten_gap",
+        "mean_posterior_std",
+        "max_posterior_std",
+        "top_ten_mean_std",
+        "remaining_budget",
+        "observed_mean",
+        "observed_std",
+        "observed_range",
+        "batch_mean",
+        "batch_mean_std",
+        "batch_mean_uncertainty",
+        "batch_max_uncertainty",
+        "batch_contains_best",
+        "batch_top_ten_fraction",
+        "expected_improvement",
+        "improvement_standard_error",
+        "experiment_cost"
+    ],
+    "regressor": {
+        "type": "ExtraTreesRegressor",
+        "n_estimators": 100,
+        "min_samples_leaf": 30,
+        "max_features": 1.0
+    }
+}

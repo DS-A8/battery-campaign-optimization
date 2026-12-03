@@ -1,0 +1,21 @@
+{
+  "campaigns": 5000,
+  "seed_start": 700000,
+  "samples": 512,
+  "baseline_samples": 4096,
+  "joint_model": "results\\joint\\models\\joint_v1\\joint_models.joblib",
+  "fqi_model": "results\\learning\\models\\fqi_v1\\fitted_q.joblib",
+  "myopic_model": "results\\learning\\models\\learned_myopic_v1\\learned_myopic.joblib",
+  "frozen_baselines": "results\\joint\\evaluations\\development_v1\\selected_baselines.csv",
+  "name": "final_test_v1",
+  "costs": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    30.0,
+    50.0
+  ],
+  "baseline_selection": "frozen"
+}

@@ -1,0 +1,11 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Normalize CSV line endings
+*.csv text eol=lf
+
+# Accept historical CSV line endings
+*.csv whitespace=cr-at-eol
+
+# Preserve generated Plotly visualizations
+website/figures/*.html -whitespace

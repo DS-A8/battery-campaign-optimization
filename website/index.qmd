@@ -1,0 +1,20 @@
+---
+title: "State & Action"
+subtitle: "Better decisions under uncertainty"
+---
+
+State & Action explores mathematical modeling, optimization, control and learning in real decision systems. The objective is to make better decisions when information, time and resources are limited.
+
+## Current research
+
+### Learning when to stop
+
+**Resource-aware sequential experimental design for battery fast-charging optimization.**
+
+Building on Attia et al. (2020), this project investigates when historical knowledge, adaptive stopping and reinforcement learning create economic value. In a matched evaluation of 5,000 simulated campaigns, empirical Bayesian myopic control reduced mean experimental duration from 16 to 8.80 days at an illustrative experimental cost, while improving recommendation quality relative to the original fixed-budget benchmark.
+
+[Explore the research and interactive results](battery-optimization.qmd)
+
+## Research philosophy
+
+Start with the decision problem. Understand its structure. Use the simplest adequate solution method. Introduce learning where uncertainty or computational complexity justifies it.

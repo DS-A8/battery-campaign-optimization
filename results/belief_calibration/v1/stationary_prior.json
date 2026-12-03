@@ -1,0 +1,9 @@
+{
+    "training_landscapes": 5000,
+    "seed_start": 820000,
+    "prior_mean": 921.0641768625752,
+    "prior_std": 114.84253040198504,
+    "gamma": 0.4229242874389499,
+    "noise_std": 164.0,
+    "relative_covariance_error": 0.8963713542253557
+}

@@ -1,0 +1,56 @@
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ==========================================
+# Local Python and Conda environments
+# ==========================================
+.venv/
+venv/
+.env
+.env.local
+
+# ==========================================
+# Quarto generated files
+# ==========================================
+.quarto/
+**/*.quarto_ipynb
+website/_site/
+website/.jupyter_cache/
+website/.quarto/
+
+# ==========================================
+# IDE and local configuration
+# ==========================================
+.vscode/
+.idea/
+
+# ==========================================
+# Operating system files
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Temporary files
+# ==========================================
+*.tmp
+*.bak
+
+# ==========================================
+# LaTeX compilation files
+# ==========================================
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.out
+*.toc
+
+/.quarto/

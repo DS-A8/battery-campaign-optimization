@@ -1,0 +1,32 @@
+{
+  "campaigns": 2000,
+  "seed_start": 600000,
+  "samples": 512,
+  "baseline_samples": 4096,
+  "joint_model": "results\\joint\\models\\empirical_joint_v1\\joint_models.joblib",
+  "fqi_model": "results\\learning\\models\\empirical_fqi_v1\\fitted_q.joblib",
+  "myopic_model": "results\\learning\\models\\empirical_myopic_v1\\learned_myopic.joblib",
+  "frozen_baselines": null,
+  "name": "empirical_development_v1",
+  "empirical_prior": "results\\belief_calibration\\v1\\empirical_prior.npz",
+  "costs": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    30.0,
+    50.0
+  ],
+  "belief": "empirical",
+  "uncertainty_thresholds": [
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "initial_batch": "first_48_protocols",
+  "baseline_selection": "development"
+}
